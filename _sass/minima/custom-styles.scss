@@ -80,3 +80,39 @@
 	.lineno, .gl { color: #565f89 } // Line Number
 	.hll   { background-color: #2c3e50 } // Marked-lines
 }
+
+.post-meta-card {
+	margin: 2em 0;
+	padding: 1.25em 1.5em;
+	border: 1px solid $tn-black-bright;
+	border-radius: 8px;
+	background: $tn-black;
+	font-size: 0.95em;
+	line-height: 1.5;
+}
+
+.post-meta-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 1em;
+	margin-bottom: 1em;
+}
+
+.post-meta-label {
+	display: block;
+	margin-bottom: 0.2em;
+	font-size: 0.85em;
+	color: #828282;
+}
+
+.post-meta-value {
+	color: $text-color;
+	word-break: break-word;
+}
+
+.post-meta-notice {
+	padding-top: 0.85em;
+	border-top: 1px solid $tn-black-bright;
+	font-size: 0.85em;
+	color: #828282;
+}

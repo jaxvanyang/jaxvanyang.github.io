@@ -1,0 +1,30 @@
+{% if page.license %}
+<div class="post-meta-card">
+  <div class="post-meta-grid">
+    <div class="post-meta-item">
+      <span class="post-meta-label">本文作者</span>
+      <span class="post-meta-value">{{ page.author | default: site.author }}</span>
+    </div>
+    <div class="post-meta-item">
+      <span class="post-meta-label">发布于</span>
+      <span class="post-meta-value">{{ page.date | date: "%Y-%m-%d" }}</span>
+    </div>
+    {% if page.modified_date %}
+    <div class="post-meta-item">
+      <span class="post-meta-label">更新于</span>
+      <span class="post-meta-value">{{ page.modified_date | date: "%Y-%m-%d" }}</span>
+    </div>
+    {% endif %}
+    <div class="post-meta-item">
+      <span class="post-meta-label">许可协议</span>
+      <span class="post-meta-value">
+        <a href="{{ page.license_url }}" target="_blank" rel="nofollow noopener noreferrer">{{ page.license }}</a>
+      </span>
+    </div>
+  </div>
+
+  <div class="post-meta-notice">
+    转载或引用本文时请遵守许可协议，注明出处！
+  </div>
+</div>
+{% endif %}

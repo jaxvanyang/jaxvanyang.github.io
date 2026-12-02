@@ -14,11 +14,15 @@ defaults:
     values:
       layout: "post"
       author: "Jax Young"
+      license: "CC BY 4.0"
+      license_url: "https://creativecommons.org/licenses/by/4.0"
   - scope:
       path: "_drafts"
     values:
       layout: "post"
       author: "Jax Young"
+      license: "CC BY 4.0"
+      license_url: "https://creativecommons.org/licenses/by/4.0"
 
 # Minima settings
 minima:
