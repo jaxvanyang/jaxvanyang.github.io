@@ -34,6 +34,8 @@ minima:
       icon: github
       url: "https://github.com/jaxvanyang"
 
+google_analytics: G-E5FEYMJJLR
+
 # Build settings
 theme: minima
 plugins:
