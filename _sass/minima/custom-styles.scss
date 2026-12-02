@@ -84,7 +84,7 @@
 .post-meta-card {
 	margin: 2em 0;
 	padding: 1.25em 1.5em;
-	border: 1px solid $tn-black-bright;
+	border: 1px solid $border-color-01;
 	border-radius: 8px;
 	background: $tn-black;
 	font-size: 0.95em;
@@ -112,7 +112,47 @@
 
 .post-meta-notice {
 	padding-top: 0.85em;
-	border-top: 1px solid $tn-black-bright;
+	border-top: 1px solid $border-color-01;
 	font-size: 0.85em;
 	color: #828282;
+}
+
+.highlight,
+pre {
+	position: relative;
+}
+
+.copy-code-button {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	padding: 4px 10px;
+	font-size: 0.75rem;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+	border: 1px solid $border-color-01;
+	color: $text-color;
+	background-color: $background-color;
+	border-radius: 4px;
+	cursor: pointer;
+	opacity: 0;
+	transition: opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+	z-index: 10;
+
+	.highlight:hover &,
+	pre:hover & {
+		opacity: 1;
+	}
+
+	&:hover {
+		background-color: $link-base-color;
+		color: $tn-white-bright;
+		border-color: $border-color-01;
+	}
+
+	&.copied {
+		background-color: $link-base-color;
+		color: $tn-white-bright;
+		border-color: $border-color-01;
+		opacity: 1;
+	}
 }
