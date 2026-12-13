@@ -30,9 +30,12 @@ minima:
   # show_excerpts: true
   date_format: "%Y-%m-%d"
   social_links:
-    - title: Jax Young at GitHub
+    - title: GitHub
       icon: github
       url: "https://github.com/jaxvanyang"
+    - title: YouTube
+      icon: youtube
+      url: "https://www.youtube.com/@jaxvanyang"
 
 google_analytics: G-E5FEYMJJLR
 
