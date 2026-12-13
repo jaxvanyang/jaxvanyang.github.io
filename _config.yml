@@ -33,6 +33,9 @@ minima:
     - title: GitHub
       icon: github
       url: "https://github.com/jaxvanyang"
+    - title: bilibili
+      icon: bilibili
+      url: "https://space.bilibili.com/39860412"
     - title: YouTube
       icon: youtube
       url: "https://www.youtube.com/@jaxvanyang"
